@@ -1,6 +1,6 @@
-# Zz — building tools that make invisible costs visible
+# Zz — AI agent tooling × security research
 
-Taiwan-based developer working where **AI coding agents** meet **quantitative research**. My rule for both: measure first, and believe a number only after it survives adversarial review.
+Taiwan-based developer working where **AI coding agents** meet **reverse engineering and security**. I build tools that make invisible costs visible, and I study how agents interact with the systems they touch — MCP servers, tool schemas, and the binaries underneath. One rule for both: measure first, believe numbers only after they survive adversarial review.
 
 ## Featured
 
@@ -17,12 +17,12 @@ Agent skill for making videos with code: choose from 56 verified open-source too
 ## What I work on
 
 - **Agent tooling** — MCP, skills, context budgets, prompt-cache economics
-- **Quant research** — Taiwan stocks, TX futures and options; pre-registered hypotheses, cost-aware backtests, significance bars that rise with trial count, no strategy called "passing" without cross-review
-- **Automation** — multi-agent workflows and silent monitors that only wake on real events
+- **Reverse engineering & security** — Ghidra / IDA Pro / Frida workflows, agent-assisted analysis via MCP (GhidraMCP, ida-pro-mcp), Android internals
+- **Quant research** — Taiwan stocks, TX futures and options; pre-registered hypotheses, cost-aware backtests, no strategy called "passing" without cross-review
 
 ## Stack
 
-Python · TypeScript · Docker · MCP
+Python · TypeScript · Docker · MCP · Ghidra · Frida
 
 ---
 
